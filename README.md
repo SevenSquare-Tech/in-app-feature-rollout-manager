@@ -20,6 +20,7 @@ feature toggling in Flutter applications with minimal overhead.
 This package is ideal for managing feature flags dynamically
 without redeploying your app.
 
+[Step-by-step Guide to Implement an In-App Feature Rollout Manager in Flutter.](https://www.sevensquaretech.com/implement-in-app-feature-rollout-manager-flutter-with-github-code/)
 ---
 
 ## Key Features
